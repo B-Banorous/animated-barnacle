@@ -1,9 +1,19 @@
 #include <iostream>
 
-using namespace std;
+/*
+*  The "#include" is a preprocessor
+*  "<iostream>" is a library, more
+*  specifically lets us use "cout"
+*/
 
+// EVERY c++ program has a main function
 int main()
 {
-    cout << "Hello world!" << endl;
+    /* Statements are instructions usually
+    *  Ending with a semicolon ";"
+    *  "std is a namespace that tells c++
+    *  to check the library for cout"
+    */
+    std::cout << "Hello world!" << std::endl;
     return 0;
 }
